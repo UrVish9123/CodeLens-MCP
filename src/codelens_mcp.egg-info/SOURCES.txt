@@ -1,0 +1,11 @@
+README.md
+pyproject.toml
+src/codelens/__init__.py
+src/codelens/__main__.py
+src/codelens/server.py
+src/codelens_mcp.egg-info/PKG-INFO
+src/codelens_mcp.egg-info/SOURCES.txt
+src/codelens_mcp.egg-info/dependency_links.txt
+src/codelens_mcp.egg-info/requires.txt
+src/codelens_mcp.egg-info/top_level.txt
+tests/test_server.py

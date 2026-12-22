@@ -1,0 +1,8 @@
+Metadata-Version: 2.4
+Name: codelens-mcp
+Version: 0.1.0
+Summary: Tiny MCP server that lets an AI assistant look at a code folder
+Requires-Python: >=3.10
+Requires-Dist: mcp>=2.0
+Provides-Extra: dev
+Requires-Dist: pytest>=8; extra == "dev"
